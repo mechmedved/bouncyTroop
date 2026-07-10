@@ -18,7 +18,7 @@ namespace Code.GamePlay.Feature.Scene
         public void Construct(ISceneLoader sceneLoader)
         {
             _sceneLoader = sceneLoader;
-            _text.SetText(_sceneName);
+            //_text.SetText(_sceneName);
             _loadSceneButton.onClick.AddListener(LoadScene);
         }
         

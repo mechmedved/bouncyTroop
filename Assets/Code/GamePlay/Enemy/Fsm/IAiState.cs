@@ -7,7 +7,7 @@ namespace Code.GamePlay.FinitStateMachine
         void Initialize(FsmContext context);
         void Enter();
         void Exit();
-        void Tick();
+        void Tick(float deltaTime);
         bool Evaluate();
     }
 }

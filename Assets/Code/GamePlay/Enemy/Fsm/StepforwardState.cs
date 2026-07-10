@@ -22,15 +22,15 @@ namespace Code.GamePlay.FinitStateMachine
         
         public void Enter()
         {
-            Debug.Log("StepforwardState:Enter");
+            //Debug.Log("<color=yellow>StepforwardState:Enter</color>");
         }
 
         public void Exit()
         {
-           
+            //Debug.Log("<color=yellow>StepforwardState:Exit</color>");   
         }
 
-        public void Tick()
+        public void Tick(float deltaTime)
         {
             lookDirection = (_context.PlayerFacade.transform.position - _context.EnemyFacade.transform.position).normalized;
             enemyRigidbody.AddForce(lookDirection * moveSpeed, ForceMode.Force);
@@ -42,7 +42,7 @@ namespace Code.GamePlay.FinitStateMachine
             float dist = Vector3.Distance(
                 _context.EnemyFacade.transform.position,
                 _context.PlayerFacade.transform.position);
-            if(dist >= _attatckRange) Debug.Log($"<color=yellow>StepforwardState:</color> True ({dist})");
+            //if(dist >= _attatckRange) Debug.Log($"<color=yellow>StepforwardState:Active</color>({dist})");
             return dist >= _attatckRange;
         }
     }

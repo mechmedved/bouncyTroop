@@ -37,7 +37,7 @@ namespace Code.GamePlay.PlayerMovement
             if (focalPoint == null) Debug.LogError("CameraPivot not found");
 
             playerInputActions = new PlayerInputActions();
-            playerRigidbody.constraints |= RigidbodyConstraints.FreezePositionY;
+            playerRigidbody.constraints = RigidbodyConstraints.FreezePositionY;
         }
         
         private void OnEnable()
@@ -77,8 +77,6 @@ namespace Code.GamePlay.PlayerMovement
             
             playerRigidbody.AddForce(focalPoint.transform.forward * forwardInput * moveSpeed, ForceMode.Force);
             
-            
-
             // Обратный импульс
             if (isBackwardImpulseScheduled)
             {

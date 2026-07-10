@@ -25,6 +25,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Burst", "Unity.Burst.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.VisualScripting.Flow.Editor", "Unity.VisualScripting.Flow.Editor.csproj", "{100cec37-812e-5ee7-5e1e-9b6a1d814d11}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.VFXToolbox.Editor", "Unity.VFXToolbox.Editor.csproj", "{1b5b1a52-886c-d9fd-96cc-05542c40a5f8}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.VisualStudio.Editor", "Unity.VisualStudio.Editor.csproj", "{300a871a-cf8a-c9cb-9918-96eb2b415e94}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.InputSystem", "Unity.InputSystem.csproj", "{74da86cb-c2ea-ba67-3f47-88c76141d813}"
@@ -140,6 +142,8 @@ Global
 		{4f13b167-97a5-d49b-55f6-c1b10bbb6370}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{100cec37-812e-5ee7-5e1e-9b6a1d814d11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{100cec37-812e-5ee7-5e1e-9b6a1d814d11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1b5b1a52-886c-d9fd-96cc-05542c40a5f8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1b5b1a52-886c-d9fd-96cc-05542c40a5f8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{300a871a-cf8a-c9cb-9918-96eb2b415e94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{300a871a-cf8a-c9cb-9918-96eb2b415e94}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{74da86cb-c2ea-ba67-3f47-88c76141d813}.Debug|Any CPU.ActiveCfg = Debug|Any CPU

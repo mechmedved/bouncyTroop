@@ -9,8 +9,8 @@ namespace Code.GamePlay.FinitStateMachine
         [SerializeField] private PlayerFacade _playerFacade;
         [SerializeField] private AiStateMachine _aiStateMachine;
         private FsmContext _context;
-        private float _timer;
-        private float _stateDuration = 0.5f;
+        private float _evalTimer;
+        private float _evalInterval = 0.5f;
 
         private void Start()
         {
@@ -23,12 +23,9 @@ namespace Code.GamePlay.FinitStateMachine
         {
             _aiStateMachine.Tick(Time.deltaTime);
             
-            _timer += Time.deltaTime;
-            if (_timer >= _stateDuration)
+            if (TimerUtils.EvaluateTimer(ref _evalTimer, _evalInterval, Time.deltaTime))
             {
-                _timer = 0f;
                 _aiStateMachine.EvaluateStates();
-                Debug.Log("FsmFink:Timer");
             }
         }
     }

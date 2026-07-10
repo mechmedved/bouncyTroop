@@ -993,6 +993,9 @@
     <Reference Include="UnityEngine.TestRunner">
       <HintPath>D:\UNITY_Projects\BouncyTroop\Library\ScriptAssemblies\UnityEngine.TestRunner.dll</HintPath>
     </Reference>
+    <Reference Include="Unity.VisualEffectGraph.Editor">
+      <HintPath>D:\UNITY_Projects\BouncyTroop\Library\ScriptAssemblies\Unity.VisualEffectGraph.Editor.dll</HintPath>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Core.Editor">
       <HintPath>D:\UNITY_Projects\BouncyTroop\Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
     </Reference>
@@ -1037,6 +1040,9 @@
     </Reference>
     <Reference Include="Unity.RenderPipelines.GPUDriven.Runtime">
       <HintPath>D:\UNITY_Projects\BouncyTroop\Library\ScriptAssemblies\Unity.RenderPipelines.GPUDriven.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualEffectGraph.Runtime">
+      <HintPath>D:\UNITY_Projects\BouncyTroop\Library\ScriptAssemblies\Unity.VisualEffectGraph.Runtime.dll</HintPath>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Shaders">
       <HintPath>D:\UNITY_Projects\BouncyTroop\Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
@@ -1132,6 +1138,10 @@
     <ProjectReference Include="Unity.Rider.Editor.csproj">
       <Project>{54486195-df10-8d98-6c77-ad2e12a93daf}</Project>
       <Name>Unity.Rider.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="Unity.VFXToolbox.Editor.csproj">
+      <Project>{1b5b1a52-886c-d9fd-96cc-05542c40a5f8}</Project>
+      <Name>Unity.VFXToolbox.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.Editor.ConversionSystem.csproj">
       <Project>{5330bcf8-461b-1eba-3903-9500440c75be}</Project>
